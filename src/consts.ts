@@ -37,6 +37,11 @@ export const FAQ_ITEMS = [
 			"The macOS lock screen message area is small. LockLines lets you design the first visible lines, check the scrollable part, and avoid surprises before pasting the message.",
 	},
 	{
+		question: "How do I scroll a long message on the lock screen?",
+		answer:
+			"Place the pointer inside the message region, then scroll with a mouse wheel or trackpad. macOS makes the message region's boundaries transparent, so enable text borders in LockLines if you want to make the region easier to see. The scroll area does not support keyboard scrolling. Apple controls these lock screen behaviors, and LockLines cannot change them.",
+	},
+	{
 		question: "Does LockLines change my wallpaper or modify system files?",
 		answer:
 			"No. The workflow is plain text. LockLines prepares the message, then you paste it into the built-in macOS lock screen message setting.",
