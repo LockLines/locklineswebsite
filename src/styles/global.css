@@ -195,6 +195,7 @@ p {
 .theme-toggle:focus-visible,
 .nav-support:focus-visible,
 .button:focus-visible,
+.developer-story-link:focus-visible,
 .developer-links a:focus-visible {
 	outline: 3px solid rgba(30, 115, 232, 0.34);
 	outline-offset: 2px;
@@ -506,6 +507,26 @@ h1 {
 	margin-top: 16px;
 	color: var(--muted);
 	font-size: 1.05rem;
+}
+
+.developer-card .developer-story {
+	margin-top: 20px;
+	padding-top: 20px;
+	border-top: 1px solid var(--line);
+}
+
+.developer-story-link {
+	display: inline-flex;
+	margin-top: 18px;
+	color: var(--blue);
+	font-weight: 800;
+	text-decoration: underline;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 4px;
+}
+
+.developer-story-link:hover {
+	text-decoration-thickness: 3px;
 }
 
 .developer-links {
