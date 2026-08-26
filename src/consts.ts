@@ -22,6 +22,7 @@ export const DEVELOPER = {
 		{ label: "Parall", href: "https://parall.app" },
 		{ label: "DockLock Lite", href: "https://docklockpro.com" },
 		{ label: "App Trust Preview", href: "https://apptrustpreview.com" },
+		{ label: "App Archiver", href: "https://apparchiver.com" },
 	],
 };
 
