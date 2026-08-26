@@ -1,0 +1,197 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+import { SITE_TITLE, SUPPORT_EMAIL } from "../consts";
+
+const pageTitle = `Terms of Use - ${SITE_TITLE}`;
+const pageDescription =
+	"Terms governing use of the LockLines website and Mac app, including the App Store license, user responsibilities, and macOS limitations.";
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={pageTitle} description={pageDescription} />
+	</head>
+	<body>
+		<header class="site-header">
+			<nav class="nav shell" aria-label="Main navigation">
+				<a class="brand" href="/" aria-label="LockLines home">
+					<img src="/app-icon.png" alt="" width="44" height="44" />
+					<span>LockLines</span>
+				</a>
+				<div class="nav-links">
+					<a href="/">Home</a>
+					<a href="/faq/">FAQ</a>
+					<a href="/support/">Support</a>
+					<a href="/privacy-policy/">Privacy</a>
+				</div>
+				<div class="nav-actions">
+					<button class="theme-toggle" type="button" data-theme-toggle aria-label="Theme: Auto" title="Theme: Auto">
+						<span class="theme-icon" aria-hidden="true"></span>
+						<span data-theme-label>Auto</span>
+					</button>
+					<a class="nav-support" href={`mailto:${SUPPORT_EMAIL}`}>Email support</a>
+				</div>
+			</nav>
+		</header>
+
+		<main class="page-main">
+			<section class="page-hero shell">
+				<h1>Terms of Use</h1>
+				<p>
+					Effective August 25, 2026. These terms govern your use of the LockLines
+					website and Mac app.
+				</p>
+			</section>
+
+			<section class="shell policy-content" aria-label="Terms of Use details">
+				<article class="policy-panel">
+					<h2>Agreement</h2>
+					<p>
+						By using the LockLines website or Mac app, you agree to these Terms of
+						Use. If you do not agree, do not use the website or app. In these terms,
+						"LockLines," "we," "us," and "the developer" refer to Ihor July.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>App Store License and Purchases</h2>
+					<p>
+						LockLines is made available through the Mac App Store. The app is
+						licensed, not sold, under the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard End User License Agreement</a> unless a different license is presented when you acquire the app. The
+						Apple license controls your use of the app and is not replaced or modified
+						by these website terms.
+					</p>
+					<p>
+						Apple handles App Store transactions, billing, taxes, delivery, and refund
+						requests under the <a href="https://www.apple.com/legal/internet-services/itunes/mw/terms.html">Apple Media Services Terms and Conditions</a> and applicable law. The developer does not directly process App Store
+						payments.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Purpose of LockLines</h2>
+					<p>
+						LockLines helps you create and preview plain-text messages for the macOS
+						lock screen. It prepares text for you to copy into System Settings. It does
+						not modify macOS, system files, security settings, your wallpaper, or the
+						lock screen interface.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Your Content and Responsibilities</h2>
+					<p>
+						You retain any rights you have in the text you enter. You are responsible
+						for that text and for ensuring that your use of it is lawful and does not
+						infringe the rights of another person.
+					</p>
+					<p>
+						A lock screen message may be visible to anyone with physical access to your
+						Mac. Do not include passwords, access credentials, financial information,
+						or other sensitive information. LockLines is not a security, device
+						tracking, or data recovery service.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>macOS Behavior and Compatibility</h2>
+					<p>
+						Apple controls the lock screen's appearance, message capacity, scrolling,
+						accessibility, and other behavior. These behaviors may vary with macOS
+						versions, devices, displays, settings, and future Apple updates. LockLines
+						cannot change those behaviors or guarantee that every preview will exactly
+						match every Mac configuration.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Privacy</h2>
+					<p>
+						The LockLines app processes message text locally on your Mac and works
+						offline. Information about website analytics and app data practices is
+						available in the <a href="/privacy-policy/">LockLines Privacy Policy</a>.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Acceptable Use</h2>
+					<p>
+						You may not use LockLines or this website for unlawful activity,
+						harassment, infringement, malware distribution, or attempts to disrupt,
+						damage, or gain unauthorized access to the app, website, or related
+						infrastructure.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Intellectual Property</h2>
+					<p>
+						LockLines, the website, branding, design, and software are owned by the
+						developer or applicable licensors and are protected by intellectual
+						property laws. These terms do not transfer ownership of those materials to
+						you. Your license to use the app is governed by the Apple Standard End User
+						License Agreement described above.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Availability and Updates</h2>
+					<p>
+						The app and website may be updated, changed, suspended, or discontinued.
+						Features and compatibility may change to improve functionality, address
+						security issues, or remain compatible with macOS and the Mac App Store.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Disclaimer</h2>
+					<p>
+						To the maximum extent permitted by applicable law, the website and app are
+						provided "as is" and "as available" without warranties that they will be
+						uninterrupted, error-free, or compatible with every macOS version or Mac.
+						Nothing in these terms excludes or limits warranties or consumer rights
+						that cannot legally be excluded or limited.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Limitation of Liability</h2>
+					<p>
+						To the maximum extent permitted by applicable law, the developer will not
+						be liable for indirect, incidental, special, consequential, or punitive
+						losses arising from your use of or inability to use LockLines or this
+						website. Nothing in these terms excludes or limits liability that cannot
+						legally be excluded or limited.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Changes to These Terms</h2>
+					<p>
+						These terms may be updated when LockLines, the website, or applicable
+						requirements change. The effective date at the top of this page will be
+						updated when changes are published. Your continued use after a change
+						means you accept the revised terms where permitted by law.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>General</h2>
+					<p>
+						If any provision of these terms is found unenforceable, the remaining
+						provisions will remain in effect. A failure to enforce a provision is not a
+						waiver of the right to enforce it later.
+					</p>
+				</article>
+
+				<article class="policy-panel">
+					<h2>Contact</h2>
+					<p>
+						Questions about these terms can be sent to <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
+					</p>
+				</article>
+			</section>
+		</main>
+	</body>
+</html>
