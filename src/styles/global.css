@@ -14,7 +14,6 @@
 	--amber: #ffbd2e;
 	--shadow: 0 24px 70px rgba(30, 42, 64, 0.16);
 	--grid-line: rgba(18, 21, 27, 0.04);
-	--header-bg: rgba(247, 248, 251, 0.86);
 	--frosted: rgba(255, 255, 255, 0.72);
 	--hero-frame: linear-gradient(145deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.42));
 }
@@ -35,7 +34,6 @@
 	--amber: #ffca57;
 	--shadow: 0 24px 78px rgba(0, 0, 0, 0.48);
 	--grid-line: rgba(255, 255, 255, 0.055);
-	--header-bg: rgba(13, 16, 22, 0.84);
 	--frosted: rgba(23, 27, 35, 0.76);
 	--hero-frame: linear-gradient(145deg, rgba(47, 57, 73, 0.82), rgba(23, 27, 35, 0.58));
 }
@@ -46,6 +44,7 @@
 
 html {
 	scroll-behavior: smooth;
+	background: var(--bg);
 }
 
 html,
@@ -107,9 +106,26 @@ p {
 	position: sticky;
 	top: 0;
 	z-index: 20;
-	border-bottom: 1px solid rgba(215, 221, 230, 0.82);
-	background: var(--header-bg);
-	backdrop-filter: blur(18px);
+	padding-top: env(safe-area-inset-top, 0px);
+	border-bottom: 1px solid var(--line);
+	background: var(--bg);
+}
+
+.site-header,
+h1,
+h2,
+h3 {
+	-webkit-user-select: none;
+	user-select: none;
+}
+
+/* Cover the space above the header during Safari overscroll. */
+.site-header::before {
+	content: "";
+	position: absolute;
+	inset: -100vh 0 100%;
+	background: var(--bg);
+	pointer-events: none;
 }
 
 .nav {
@@ -117,7 +133,7 @@ p {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
-	gap: 22px;
+	gap: 14px;
 }
 
 .brand {
@@ -138,7 +154,8 @@ p {
 .nav-links {
 	display: flex;
 	align-items: center;
-	gap: 24px;
+	flex-wrap: wrap;
+	gap: 12px 20px;
 	color: var(--muted);
 	font-size: 0.96rem;
 	font-weight: 600;
@@ -700,6 +717,12 @@ h1 {
 		padding: 14px 0;
 	}
 
+	.nav-links {
+		order: 3;
+		width: 100%;
+		justify-content: center;
+	}
+
 	.hero-grid,
 	.split,
 	.use-case-layout,
@@ -731,10 +754,11 @@ h1 {
 		position: static;
 	}
 
+	.site-header::before {
+		display: none;
+	}
+
 	.nav-links {
-		order: 3;
-		width: 100%;
-		justify-content: space-between;
 		gap: 12px;
 		font-size: 0.9rem;
 	}
@@ -819,5 +843,12 @@ h1 {
 
 	.footer-grid {
 		flex-direction: column;
+	}
+}
+
+@media (max-width: 410px) {
+	.home-links {
+		max-width: 17rem;
+		margin-inline: auto;
 	}
 }

@@ -1,5 +1,6 @@
 ---
 import BaseHead from "../components/BaseHead.astro";
+import SiteHeader from "../components/SiteHeader.astro";
 import { DEVELOPER, SITE_TITLE, SUPPORT_EMAIL } from "../consts";
 
 const pageTitle = `Support - ${SITE_TITLE}`;
@@ -20,27 +21,7 @@ const supportTips = [
 		<BaseHead title={pageTitle} description={pageDescription} />
 	</head>
 	<body>
-		<header class="site-header">
-			<nav class="nav shell" aria-label="Main navigation">
-				<a class="brand" href="/" aria-label="LockLines home">
-					<img src="/app-icon.png" alt="" width="44" height="44" />
-					<span>LockLines</span>
-				</a>
-				<div class="nav-links">
-					<a href="/">Home</a>
-					<a href="/faq/">FAQ</a>
-					<a href="/privacy-policy/">Privacy</a>
-					<a href="/terms-of-use/">Terms</a>
-				</div>
-				<div class="nav-actions">
-					<button class="theme-toggle" type="button" data-theme-toggle aria-label="Theme: Auto" title="Theme: Auto">
-						<span class="theme-icon" aria-hidden="true"></span>
-						<span data-theme-label>Auto</span>
-					</button>
-					<a class="nav-support" href={`mailto:${SUPPORT_EMAIL}`}>Email support</a>
-				</div>
-			</nav>
-		</header>
+		<SiteHeader />
 
 		<main class="page-main">
 			<section class="page-hero shell">

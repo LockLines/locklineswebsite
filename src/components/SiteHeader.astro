@@ -1,0 +1,41 @@
+---
+import { SITE_TITLE, SUPPORT_EMAIL } from "../consts";
+
+const path = Astro.url.pathname.replace(/\/?$/, "/");
+const mainLinks = [
+	{ label: "Changelog", href: "/changelog/" },
+	{ label: "FAQ", href: "/faq/" },
+	{ label: "Support", href: "/support/" },
+];
+const links = path === "/"
+	? [
+		{ label: "Features", href: "#features" },
+		{ label: "Screenshots", href: "#screenshots" },
+		...mainLinks,
+	]
+	: [
+		{ label: "Home", href: "/" },
+		...mainLinks,
+		{ label: "Privacy", href: "/privacy-policy/" },
+		{ label: "Terms", href: "/terms-of-use/" },
+	].filter((link) => link.href !== path);
+---
+
+<header class="site-header">
+	<nav class="nav shell" aria-label="Main navigation">
+		<a class="brand" href="/" aria-label={`${SITE_TITLE} home`}>
+			<img src="/app-icon.png" alt="" width="44" height="44" />
+			<span>{SITE_TITLE}</span>
+		</a>
+		<div class:list={["nav-links", { "home-links": path === "/" }]}>
+			{links.map((link) => <a href={link.href}>{link.label}</a>)}
+		</div>
+		<div class="nav-actions">
+			<button class="theme-toggle" type="button" data-theme-toggle aria-label="Theme: Auto" title="Theme: Auto">
+				<span class="theme-icon" aria-hidden="true"></span>
+				<span data-theme-label>Auto</span>
+			</button>
+			<a class="nav-support" href={`mailto:${SUPPORT_EMAIL}`}>Email support</a>
+		</div>
+	</nav>
+</header>
