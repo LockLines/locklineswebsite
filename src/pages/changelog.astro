@@ -7,7 +7,6 @@ const pageTitle = `Changelog - ${SITE_TITLE}`;
 const pageDescription =
 	"Release dates and changes for each version of LockLines on the Mac App Store.";
 
-// Fastline's English notes for 1.1.0 also match Apple's 1.2.0 listing.
 const stylingNotes = [
 	"Custom font styling to make your lock screen look unique.",
 	"Your text is now saved across app restarts, so you can continue where you left off.",
@@ -15,7 +14,24 @@ const stylingNotes = [
 ];
 
 const releases = [
-	{ version: "1.2.0", date: "2026-12-18", notes: stylingNotes },
+	{
+		version: "1.2.0",
+		date: "2026-12-18",
+		notes: [
+			"Search the Theme Gallery by name, description, or sample message. You can find styled text by typing ordinary letters.",
+			'Switch between "Design" and "My Edits" in the Copy tab. LockLines keeps your manual edits separate, even when you change the design or reopen the app.',
+			"Undo and redo now work independently in the Visible, Scroll, and Copy tabs.",
+			"Fixed a spacing issue that could show Scroll text on the first screen when the Visible message was short.",
+			"The preview now accounts for wrapped lines and tall characters. Its scroll buttons follow your position in the message.",
+			"Clearer warnings explain when text exceeds the four-line limit in Visible or the 1,000-line limit in Scroll.",
+			"Long messages with borders and fills now format faster. Wallpaper previews load more efficiently, and the symbol picker loads its grid only when opened.",
+			"Reversing text now preserves mixed font styles and keeps multi-part emoji intact.",
+			"Copying a blank message no longer clears your clipboard.",
+			"If a saved setting is damaged, LockLines keeps the rest of your message, draft, and settings.",
+			"Added Portuguese for Brazil and Portugal, Spanish for the United States, and Traditional Chinese for Hong Kong.",
+			"Localized theme names, descriptions, sample messages, and text editing tools.",
+		],
+	},
 	{ version: "1.1.0", date: "2026-06-12", notes: stylingNotes },
 	{ version: "1.0.1", date: "2026-05-28", notes: ["Added 30+ languages."] },
 	{ version: "1.0.0", date: "2026-05-26", notes: ["Initial release on the Mac App Store."] },
@@ -35,7 +51,7 @@ const releaseDate = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZo
 			<section class="page-hero shell">
 				<h1>LockLines Changelog</h1>
 				<p>
-					Release notes from the <a href={APP_STORE_URL}>Mac App Store</a>.
+					Get the latest version of LockLines on the <a href={APP_STORE_URL}>Mac App Store</a>.
 				</p>
 			</section>
 
